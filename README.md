@@ -1,3 +1,5 @@
+No longer maintained.
+
 # opencode-ruby
 
 Idiomatic Ruby client for [OpenCode](https://opencode.ai). Block-form streaming, value-object responses, automatic SSE reconnection.
